@@ -1,11 +1,10 @@
 # Welcome to the MyDeckAPI wiki!
 
-# This is a card game api to simulate different actions of a card game
+If you have suggestions on improvements you can contact me at @ hayesja99@gmail.com
+
+Feel free to fork or add pull requests for additions
 
 # Table of Contents
-- [Welcome to the MyDeckAPI wiki!](#welcome-to-the-mydeckapi-wiki-)
-- [This is a card game api to simulate different actions of a card game](#this-is-a-card-game-api-to-simulate-different-actions-of-a-card-game)
-- [Table of Contents](#table-of-contents)
 - [Models](#models)
   * [Session](#session)
   * [Player](#player)
@@ -53,6 +52,8 @@
     + [Example Body Request](#example-body-request-2)
     + [Example Response](#example-response-5)
 - [External Documentation](#external-documentation)
+  * [RAPID API](#rapid-api)
+  * [Postman Collection Documentation](#postman-collection-documentation)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -968,5 +969,11 @@ _Default From Remaining Amount = 0_
 ```
 
 # External Documentation
+
+## RAPID API
+https://rapidapi.com/jhayes99823/api/mydeckapi2/endpoints
+
+## Postman Collection Documentation
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://god.postman.co/run-collection/d359675b7b8b75e313c9)
 
 
