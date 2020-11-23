@@ -1,8 +1,60 @@
-#Welcome to the MyDeckAPI wiki!
+# Welcome to the MyDeckAPI wiki!
 
-#This is a card game api to simulate different actions of a card game
+# This is a card game api to simulate different actions of a card game
 
 # Table of Contents
+- [Welcome to the MyDeckAPI wiki!](#welcome-to-the-mydeckapi-wiki-)
+- [This is a card game api to simulate different actions of a card game](#this-is-a-card-game-api-to-simulate-different-actions-of-a-card-game)
+- [Table of Contents](#table-of-contents)
+- [Models](#models)
+  * [Session](#session)
+  * [Player](#player)
+  * [Pile](#pile)
+  * [Card](#card)
+- [Endpoints](#endpoints)
+  * [Create Session](#create-session)
+    + [POST](#post)
+    + [URL: https://my-deck-api.herokuapp.com/api/v1/session](#url--https---my-deck-apiherokuappcom-api-v1-session)
+    + [Interfaces Used In Request](#interfaces-used-in-request)
+      - [NewPlayerDTO](#newplayerdto)
+      - [NewPileDTO](#newpiledto)
+      - [NewSessionDTO](#newsessiondto)
+    + [Example Body Request](#example-body-request)
+    + [Example Response](#example-response)
+  * [Get Pile By Session Id and Pile Name](#get-pile-by-session-id-and-pile-name)
+    + [GET](#get)
+    + [URL: https://my-deck-api.herokuapp.com/api/v1/pile](#url--https---my-deck-apiherokuappcom-api-v1-pile)
+    + [Query Params](#query-params)
+    + [Example Query Param Request Values](#example-query-param-request-values)
+    + [Example Response](#example-response-1)
+  * [Get Player By Session Id and Player Name](#get-player-by-session-id-and-player-name)
+    + [GET](#get-1)
+    + [URL: https://my-deck-api.herokuapp.com/api/v1/player](#url--https---my-deck-apiherokuappcom-api-v1-player)
+    + [Query Params](#query-params-1)
+    + [Example Query Param Request Values](#example-query-param-request-values-1)
+    + [Example Response](#example-response-2)
+  * [Draw](#draw)
+    + [POST](#post-1)
+    + [URL: https://my-deck-api.herokuapp.com/api/v1/player/draw](#url--https---my-deck-apiherokuappcom-api-v1-player-draw)
+    + [Body Request Values](#body-request-values)
+    + [Example DEFAULT Body Request](#example-default-body-request)
+    + [Example Body Request with Amount](#example-body-request-with-amount)
+    + [Example Response](#example-response-3)
+  * [Discard](#discard)
+    + [POST](#post-2)
+    + [URL: https://my-deck-api.herokuapp.com/api/v1/player/discard](#url--https---my-deck-apiherokuappcom-api-v1-player-discard)
+    + [Body Request Values](#body-request-values-1)
+    + [Example Body Request](#example-body-request-1)
+    + [Example Response](#example-response-4)
+  * [Shuffle from one pile to another pile](#shuffle-from-one-pile-to-another-pile)
+    + [POST](#post-3)
+    + [URL: https://my-deck-api.herokuapp.com/api/v1/pile/shuffle](#url--https---my-deck-apiherokuappcom-api-v1-pile-shuffle)
+    + [Body Request Values](#body-request-values-2)
+    + [Example Body Request](#example-body-request-2)
+    + [Example Response](#example-response-5)
+- [External Documentation](#external-documentation)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
 # Models
